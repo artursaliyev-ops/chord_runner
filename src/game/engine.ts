@@ -190,7 +190,6 @@ function handleKeyDown(e: KeyboardEvent) {
     return
   }
   if (state.gameOver && (e.code === 'Space' || e.code === 'Enter')) {
-    const prevMode = state.gameMode
     Object.assign(state, createInitialState())
     state.modeSelectScreen = true
     return
