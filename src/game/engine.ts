@@ -750,7 +750,6 @@ function drawPianoKeyboard() {
 
   // Draw black keys on top
   // We need to map each black key to the correct x position based on preceding white keys
-  wx = 0
   let whiteIdx = 0
   for (let i = 0; i < totalSemitones; i++) {
     if (isWhite[i % 12]) {
